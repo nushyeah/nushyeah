@@ -4,12 +4,12 @@ I'm a Computer Science graduate (June 2026) focused on building responsive web a
 ---
 
 ### 👩‍💻Tech skills and tools:
--**Language:** HTML, CSS, JavaScript, Java, C, C++ <br>
--**Machine Learning:** Node.js, Express, FastAPI, PyTorch, Scikit-Learn, Hugging Face <br>
--**Tools & platforms:** Git, GitHub, Windows, Linux<br>
+- **Language:** HTML, CSS, JavaScript, Java, C, C++ 
+- **Machine Learning:** Node.js, Express, FastAPI, PyTorch, Scikit-Learn, Hugging Face
+- **Tools & platforms:** Git, GitHub, Windows, Linux
 
 ---
 
 ### 📫Connect with me:
--[LinkedIn] (www.linkedin.com/in/nushyeah)
--[Email] (mailto:konkaboti159@gmail.com)
+- [LinkedIn] (www.linkedin.com/in/nushyeah)
+- [Email] (mailto:konkaboti159@gmail.com)
