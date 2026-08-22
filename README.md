@@ -4,9 +4,9 @@ I'm a Computer Science graduate (June 2026) focused on building responsive web a
 ---
 
 ### 👩‍💻Tech skills and tools:
--**Language:** HTML, CSS, JavaScript, Java, C, C++
--**Machine Learning:** Node.js, Express, FastAPI, PyTorch, Scikit-Learn, Hugging Face
--**Tools & platforms:** Git, GitHub, Windows, Linux
+-**Language:** HTML, CSS, JavaScript, Java, C, C++ <br>
+-**Machine Learning:** Node.js, Express, FastAPI, PyTorch, Scikit-Learn, Hugging Face <br>
+-**Tools & platforms:** Git, GitHub, Windows, Linux<br>
 
 ---
 
